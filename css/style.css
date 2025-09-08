@@ -1,0 +1,119 @@
+body{background-color: #1B3C53;
+margin: 0px;}
+.superman{background-color: #1B3C53;
+}
+
+h1{ 
+margin-top: 0;
+font-family: 'Hilliamoon', sans-serif;
+font-size: 80px;
+color: #F9F3EF;
+margin-left: 500px;}
+p{font-family: 'Hilliamoon', sans-serif;
+font-size: 30px;
+font-family: 'Longsile', sans-serif;
+color: #F9F3EF;
+margin-left: 610px;}
+
+:root{--baground-color:#f5f0e6;
+  --outline:#c4b8a4;
+  --widget-width:800px;
+  --cell-height:120px;
+  --font-family: 'Patrick Hand', cursive;
+}
+
+/* Basic resets */
+*{box-sizing:border-box}
+body{font-family:var(--font-family); margin:0; padding:18px; background:#fff; color:#222; -webkit-font-smoothing:antialiased}
+
+/* Layout */
+.widget-root{display:flex; gap:18px; align-items:flex-start; max-width:1400px;}
+.controls{width:280px; padding:14px; border:2px solid #e3e3e3; border-radius:10px; background:#fafafa}
+.controls h2{margin:0 0 8px 0;font-size:1.05rem}
+.controls label{display:block; margin:8px 0; font-size:.95rem}
+.controls input[type="text"], .controls input[type="number"], .controls select, .controls textarea{width:100%; padding:6px 8px; margin-top:6px; border:1px solid #ddd; border-radius:6px}
+.controls input[type="color"]{padding:2px; height:34px}
+.controls input[type="range"]{width:100%}
+.controls button{margin-top:8px; padding:8px; width:100%; border-radius:8px; border:0; cursor:pointer; background:#333; color:white}
+
+/* Calendar styling */
+.calendar { width: var(--widget-width); border: 2px solid var(--outline); background: var(--bg); box-shadow: 0 6px 18px rgba(0,0,0,0.08); border-radius:6px; overflow:hidden; }
+.cover { height:300px; background: url('https://images.unsplash.com/photo-1549880183-1c8b31b2f8c0?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat; border-bottom: 2px solid var(--outline); }
+.calendar-body { display:flex; padding:12px; gap:12px;}
+.left-pane{width:220px; display:flex; flex-direction:column; gap:12px}
+.month-big{background:transparent; padding:10px; border-radius:8px; text-align:center}
+.month-num{font-size:4.6rem; line-height:0.9; font-weight:700}
+.month-name{font-size:1.3rem; margin-top:4px}
+.year-big{font-size:1.1rem; color:#333; margin-top:6px}
+
+.notes-box textarea{min-height:140px; resize:vertical; padding:8px; border-radius:8px; border:1px dashed #d6d6d6; background:rgba(255,255,255,0.6)}
+
+.grid-area{flex:1}
+.weekday-row{display:grid; grid-template-columns:repeat(7,1fr); text-align:center; font-weight:700; margin-bottom:8px}
+.grid{display:grid; grid-template-columns:repeat(7,1fr); gap:0; border-top:2px solid var(--outline); border-left:2px solid var(--outline)}
+.day{
+  border-right:2px solid var(--outline);
+  border-bottom:2px solid var(--outline);
+  padding:6px;
+  min-height:var(--cell-height);
+  position:relative;
+  overflow:auto;
+  background: rgba(255,255,255,0.6);
+}
+.day .day-num{position:absolute; top:6px; left:6px; font-weight:700}
+.events{margin-top:26px; display:flex; flex-direction:column; gap:6px}
+.event-pill{padding:6px 8px; border-radius:8px; font-size:0.86rem; color:#fff; cursor:pointer; box-shadow:0 1px 3px rgba(0,0,0,0.15)}
+.event-pill.todo{opacity:0.95}
+.event-pill.reminder{opacity:0.95}
+
+/* Small screens */
+@media (max-width:980px){
+  .widget-root{flex-direction:column}
+  .controls{width:100%}
+  .calendar{width:100%}
+}
+
+
+/* Modal */
+.modal{position:fixed; inset:0; display:flex; align-items:center; justify-content:center; background:rgba(0,0,0,0.35)}
+.modal.hidden{display:none}
+.modal-inner{background:white; width:420px; max-width:92%; padding:16px; border-radius:10px; box-shadow:0 8px 30px rgba(0,0,0,0.2)}
+.modal-inner h3{margin:0 0 8px 0}
+.modal-inner .evt{display:flex; gap:8px; align-items:center; margin:8px 0}
+.modal-inner .evt input[type="text"]{flex:1}
+.modal-inner .small-btn{padding:6px 8px; border-radius:6px; border:0; cursor:pointer}
+/* Star toggle button */
+#toggleControls {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  font-size: 34px;
+  background: none;
+  border: none;
+  color: gold;
+  cursor: pointer;
+  transition: transform 0.3s ease, text-shadow 0.3s ease;
+  z-index: 9999;
+}
+
+#toggleControls:hover {
+  transform: scale(1.2);
+}
+
+#toggleControls.glow {
+  text-shadow: 0 0 10px gold, 0 0 20px gold, 0 0 30px orange;
+}
+
+/* Smooth hide/show animation for panel */
+.controls {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.controls.hidden {
+  opacity: 0;
+  transform: scale(0.95);
+  pointer-events: none;
+}
+
+         
+        

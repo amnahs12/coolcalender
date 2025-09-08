@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Amnah's Site</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="calender.js"></script>
+<link rel="icon" href="css/favicon.ico">
+<link href="https://fonts.cdnfonts.com/css/hilliamoon" rel="stylesheet">
+<link href="https://fonts.cdnfonts.com/css/longsile" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Libre+Baskerville:ital@0;1&family=Montserrat:wght@400;700&family=Times+New+Roman&family=Georgia&family=Palatino+Linotype&family=Garamond&family=Arial&family=Helvetica&family=Open+Sans&family=Roboto&family=Lato&family=Poppins&family=Raleway&family=Ubuntu&family=Futura&family=Pacifico&family=Lobster&family=Bebas+Neue&family=Abril+Fatface&family=Playfair+Display&family=Oswald&family=Righteous&family=Dancing+Script&family=Shadows+Into+Light&family=Great+Vibes&family=Orbitron&family=Monoton&family=Audiowide&family=Press+Start+2P&family=Amatic+SC&family=VT323&family=Special+Elite&family=Cinzel&family=UnifrakturMaguntia&family=Creepster&family=Henny+Penny&family=Snowburst+One&family=Eater&family=Courier+New&family=Source+Code+Pro&family=Roboto+Mono&family=Fira+Code&family=Indie+Flower&family=Permanent+Marker&family=Caveat&family=Kalam&family=Gloria+Hallelujah&family=Covered+By+Your+Grace&family=Nothing+You+Could+Do&family=Sacramento&display=swap" rel="stylesheet">         
+<script src="calendar.js"></script>
+</head>
+<body>
+<div class="superman">
+<h1>Hi , I am Amnah.</h1>
+<p>A Student.</p>
+</div>
+  
+<div class="widget-root">
+  <aside class="controls">
+    <h2>Calendar Widget — Controls</h2>
+
+    <label>Month
+      <select id="monthSelect"></select>
+    </label>
+
+    <label>Year
+      <input id="yearInput" type="number" min="1900" max="2100" value="2025">
+    </label>
+
+    <label>Font
+      <select id="fontSelect">
+        <option value="'Patrick Hand', cursive">Patrick Hand (default)</option>
+        <option value="'Montserrat', sans-serif">Montserrat</option>
+        <option value="'Libre Baskerville', serif">Libre Baskerville</option>
+        <option value="'Times New Roman', serif">Times New Roman (Classic)</option>
+  <option value="'Georgia', serif">Georgia (Elegant)</option>
+  <option value="'Palatino Linotype', 'Book Antiqua', Palatino, serif">Palatino (Traditional)</option>
+  <option value="'Garamond', serif">Garamond (Timeless)</option>
+  
+  <!-- Modern Sans-Serif Fonts -->
+  <option value="'Arial', sans-serif">Arial (Standard)</option>
+  <option value="'Helvetica', sans-serif">Helvetica (Modern Classic)</option>
+  <option value="'Montserrat', sans-serif">Montserrat (Popular)</option>
+  <option value="'Open Sans', sans-serif">Open Sans (Clean)</option>
+  <option value="'Roboto', sans-serif">Roboto (Google Style)</option>
+  <option value="'Lato', sans-serif">Lato (Friendly)</option>
+  <option value="'Poppins', sans-serif">Poppins (Geometric)</option>
+  <option value="'Raleway', sans-serif">Raleway (Elegant)</option>
+  <option value="'Ubuntu', sans-serif">Ubuntu (Tech)</option>
+  <option value="'Futura', sans-serif">Futura (Bauhaus)</option>
+  
+  <!-- Display & Unique Fonts -->
+  <option value="'Pacifico', cursive">Pacifico (Casual Script)</option>
+  <option value="'Lobster', cursive">Lobster (Bold Script)</option>
+  <option value="'Bebas Neue', cursive">Bebas Neue (All Caps)</option>
+  <option value="'Abril Fatface', cursive">Abril Fatface (Decorative)</option>
+  <option value="'Playfair Display', serif">Playfair Display (Elegant)</option>
+  <option value="'Oswald', sans-serif">Oswald (Condensed)</option>
+  <option value="'Righteous', cursive">Righteous (Retro)</option>
+  <option value="'Dancing Script', cursive">Dancing Script (Handwriting)</option>
+  <option value="'Shadows Into Light', cursive">Shadows Into Light (Casual)</option>
+  <option value="'Great Vibes', cursive">Great Vibes (Elegant Script)</option>
+  <option value="'Orbitron', sans-serif">Orbitron (Sci-Fi)</option>
+  <option value="'Monoton', cursive">Monoton (Retro Display)</option>
+  <option value="'Audiowide', cursive">Audiowide (Tech)</option>
+  <option value="'Press Start 2P', cursive">Press Start 2P (Pixel)</option>
+  <option value="'Amatic SC', cursive">Amatic SC (Handwritten)</option>
+  <option value="'VT323', monospace">VT323 (Retro Tech)</option>
+  <option value="'Special Elite', cursive">Special Elite (Typewriter)</option>
+  <option value="'Cinzel', serif">Cinzel (Decorative Serif)</option>
+  <option value="'UnifrakturMaguntia', cursive">UnifrakturMaguntia (Gothic)</option>
+  <option value="'Creepster', cursive">Creepster (Horror)</option>
+  <option value="'Henny Penny', cursive">Henny Penny (Whimsical)</option>
+  <option value="'Snowburst One', cursive">Snowburst One (Decorative)</option>
+  <option value="'Eater', cursive">Eater (Gothic Display)</option>
+  
+  <!-- Monospace Fonts -->
+  <option value="'Courier New', monospace">Courier New (Classic Mono)</option>
+  <option value="'Source Code Pro', monospace">Source Code Pro (Code)</option>
+  <option value="'Roboto Mono', monospace">Roboto Mono (Modern Code)</option>
+  <option value="'Fira Code', monospace">Fira Code (Programming)</option>
+  
+  <!-- Handwriting Fonts -->
+  <option value="'Patrick Hand', cursive">Patrick Hand (Friendly)</option>
+  <option value="'Indie Flower', cursive">Indie Flower (Casual)</option>
+  <option value="'Permanent Marker', cursive">Permanent Marker (Marker)</option>
+  <option value="'Caveat', cursive">Caveat (Brush)</option>
+  <option value="'Kalam', cursive">Kalam (Informal)</option>
+  <option value="'Gloria Hallelujah', cursive">Gloria Hallelujah (Casual)</option>
+  <option value="'Covered By Your Grace', cursive">Covered By Your Grace (Relaxed)</option>
+  <option value="'Nothing You Could Do', cursive">Nothing You Could Do (Handwriting)</option>
+  <option value="'Sacramento', cursive">Sacramento (Elegant Script)</option>
+  
+  <!-- Additional Handwriting Fonts -->
+  <option value="'School Notes', cursive">School Notes</option>
+  <option value="'magicdust', cursive">magicdust</option>
+  <option value="'lovekind', cursive">lovekind</option>
+  <option value="'Sundaze', cursive">Sundaze</option>
+  <option value="'Favorite Notebook', cursive">Favorite Notebook</option>
+  <option value="'Autumn Market', cursive">Autumn Market</option>
+  <option value="'Dream Chaser', cursive">Dream Chaser</option>
+  <option value="'beachside', cursive">beachside</option>
+  <option value="'Cute Daisy', cursive">Cute Daisy</option>
+  <option value="'Sugar Rush', cursive">Sugar Rush</option>
+  <option value="'dean may', cursive">dean may</option>
+  <option value="'Spring Fresh', cursive">Spring Fresh</option>
+      </select>
+    </label>
+
+    <label>Cover Image URL
+      <input id="coverUrl" type="text" placeholder="https://...">
+    </label>
+
+    <label>Background color
+      <input id="bgColor" type="color" value="#f5f0e6">
+    </label>
+
+    <label>Outline color
+      <input id="outlineColor" type="color" value="#c4b8a4">
+    </label>
+
+    <label>Widget width (px)
+      <input id="widgetWidth" type="range" min="360" max="1200" value="800">
+    </label>
+
+    <label>Day cell height (px)
+      <input id="cellHeight" type="range" min="80" max="220" value="120">
+    </label>
+
+    <hr>
+    <h3>Add event</h3>
+
+    <label>Date
+      <input id="eventDate" type="date">
+    </label>
+
+    <label>Title
+      <input id="eventTitle" type="text" placeholder="Event / Todo">
+    </label>
+
+    <label>Type
+      <select id="eventType">
+        <option value="event">Event</option>
+        <option value="todo">To-do</option>
+        <option value="reminder">Reminder</option>
+      </select>
+    </label>
+
+    <label>Color
+      <input id="eventColor" type="color" value="#f08080">
+    </label>
+
+    <button id="addEventBtn">Add Event</button>
+
+    <hr>
+    <button id="clearEvents">Clear All Events</button>
+  
+  </aside>
+
+  <main class="calendar-wrap">
+    <div class="calendar" id="calendar">
+      <div class="cover" id="cover"></div>
+      <div class="calendar-body">
+        <div class="left-pane">
+          <div class="month-big" id="monthBig">
+            <div class="month-num" id="monthNumber">10</div>
+            <div class="month-name" id="monthName">October</div>
+            <div class="year-big" id="yearBig">2025</div>
+          </div>
+          <div class="notes-box">
+            <textarea id="notes" placeholder="Notes..."></textarea>
+          </div>
+        </div>
+
+        <div class="grid-area">
+          <div class="weekday-row">
+            <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+          </div>
+          <div class="grid" id="grid"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<!-- Modal for editing events -->
+<div id="modal" class="modal hidden">
+  <div class="modal-inner">
+    <h3>Edit events for <span id="modalDateLabel"></span></h3>
+    <div id="modalEvents"></div>
+    <hr>
+    <button id="closeModal">Close</button>
+    
+  </div>
+</div>
+<!-- Star Toggle Button -->
+<button class="settings-icon" id="toggleControls">⭐</button>
+
+<!-- Hidden Controls Panel -->
+<div class="controls hidden" id="controlsPanel">
+  <label>Background Color: <input type="color" id="bgColor"></label>
+  <label>Font: 
+    <select id="fontSelect">
+      <option value="Arial">Arial</option>
+      <option value="Georgia">Georgia</option>
+      <option value="Courier New">Courier New</option>
+    </select>
+  </label>
+  <label>Outline Color: <input type="color" id="outlineColor"></label>
+  <label>Cover Image URL: <input type="text" id="coverImage"></label>
+</div> 
+</body>
+</html>
